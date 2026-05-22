@@ -1,0 +1,30 @@
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# Env files
+.env
+
+# Logs
+*.log
+npm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# Lock files
+package-lock.json
+yarn.lock
+
+# Coverage
+coverage/
+
+# IDE
+.idea/
